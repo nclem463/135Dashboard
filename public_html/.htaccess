@@ -1,0 +1,16 @@
+AuthType Basic
+AuthName "Restricted Content"
+AuthUserFile /etc/apache2/.htpasswd
+Require valid-user
+ErrorDocument 404 /new404.html
+Header always set Server "CSE135 Server"
+Header unset X-Powered-By
+Options +ExecCGI
+AddHandler cgi-script .pl
+AddHandler cgi-script .cgi
+AddHandler cgi-script .py
+AddHandler cgi-script .php
+DirectoryIndex index.pl index.html
+DirectoryIndex index.cgi index.html
+DirectoryIndex index.py index.html
+DirectoryIndex index.php index.html

@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-5SK969NH');</script>
+    <script src="https://cdn.logr-in.com/LogRocket.min.js" crossorigin="anonymous"></script>
+    <script>window.LogRocket && window.LogRocket.init('xouhfd/niclemsite');</script>
+    <script>
+    var _paq = window._paq = window._paq || [];
+    _paq.push(['trackPageView']);
+    _paq.push(['enableLinkTracking']);
+    (function() {
+        var u="https://niclemsite.matomo.cloud/";
+        _paq.push(['setTrackerUrl', u+'matomo.php']);
+        _paq.push(['setSiteId', '1']);
+        var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+        g.async=true; g.src='https://cdn.matomo.cloud/niclemsite.matomo.cloud/matomo.js'; s.parentNode.insertBefore(g,s);
+    })();
+    </script>
+ 
+    <title>CSE 135 - Win 2026</title>
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+ 
+    <style>
+        :root {
+            --primary: #4f46e5;
+            --primary-dark: #4338ca;
+            --bg: #f0f0f5;
+            --card-bg: #ffffff;
+            --text: #1a1a2e;
+            --text-muted: #6b6b8a;
+            --border: #e2e2ed;
+            --link: #3d3db4;
+            --link-visited: #6b4fa8;
+        }
+ 
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+ 
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            min-height: 100vh;
+        }
+ 
+        header {
+            background-color: var(--primary);
+            color: white;
+            padding: 0 32px;
+            height: 52px;
+            display: flex;
+            align-items: center;
+            font-size: 0.95rem;
+            font-weight: 500;
+            letter-spacing: 0.01em;
+        }
+ 
+        main {
+            max-width: 860px;
+            margin: 40px auto;
+            padding: 0 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+ 
+        .welcome-card {
+            background: var(--card-bg);
+            border-radius: 10px;
+            padding: 28px 32px;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.07);
+        }
+ 
+        .welcome-card h1 {
+            font-size: 1.9rem;
+            font-weight: 700;
+            color: var(--text);
+            margin-bottom: 4px;
+        }
+ 
+        .welcome-card .subtitle {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+ 
+        .team-card {
+            background: var(--card-bg);
+            border-radius: 10px;
+            padding: 24px 32px;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.07);
+        }
+ 
+        .team-card h2 {
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            margin-bottom: 14px;
+        }
+ 
+        .team-card .label {
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            margin-bottom: 6px;
+            margin-top: 12px;
+        }
+ 
+        .team-card .status-pill {
+            display: inline-block;
+            background: #ededfa;
+            color: var(--primary);
+            font-size: 0.8rem;
+            font-weight: 500;
+            padding: 3px 10px;
+            border-radius: 99px;
+            margin-bottom: 12px;
+        }
+ 
+        .team-card ul {
+            list-style: none;
+            padding: 0;
+        }
+ 
+        .team-card ul li {
+            padding: 4px 0;
+            font-size: 0.95rem;
+        }
+ 
+        .section-card {
+            background: var(--card-bg);
+            border-radius: 10px;
+            padding: 24px 32px;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.07);
+        }
+ 
+        .section-card h3 {
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--text);
+            margin-bottom: 16px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--border);
+        }
+ 
+        .link-group {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            margin-bottom: 16px;
+        }
+ 
+        .link-group:last-child {
+            margin-bottom: 0;
+        }
+ 
+        .lang-label {
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.07em;
+            margin-bottom: 4px;
+            margin-top: 6px;
+        }
+ 
+        .link-group a {
+            color: var(--link);
+            text-decoration: none;
+            font-size: 0.9rem;
+            padding: 5px 0;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: color 0.15s;
+        }
+ 
+        .link-group a::before {
+            content: '';
+            display: inline-block;
+            width: 5px;
+            height: 5px;
+            border-radius: 50%;
+            background: var(--primary);
+            opacity: 0.5;
+            flex-shrink: 0;
+        }
+ 
+        .link-group a:hover {
+            color: var(--primary-dark);
+            text-decoration: underline;
+        }
+ 
+        .link-group a:visited {
+            color: var(--link-visited);
+        }
+ 
+        .divider {
+            height: 1px;
+            background: var(--border);
+            margin: 12px 0;
+        }
+    </style>
+</head>
+<body>
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5SK969NH"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+ 
+    <header>CSE 135</header>
+ 
+    <main>
+        <div class="welcome-card">
+            <h1>CSE 135</h1>
+            <div class="subtitle">Winter 2026</div>
+        </div>
+ 
+        <div class="team-card">
+            <h2>Team</h2>
+            <span class="status-pill">Solo</span>
+            <div class="label">Members</div>
+            <ul>
+                <li><a href="/members/nickclements.html">Nicholas Clements</a></li>
+            </ul>
+        </div>
+ 
+        <div class="section-card">
+            <h3>Homework 1</h3>
+            <div class="link-group">
+                <a href="/hello.php">PHP</a>
+                <a href="/favicon.ico">Favicon</a>
+                <a href="/hw1/robots.txt">robots.txt</a>
+                <a href="/hw1/report.html">Report</a>
+                <a href="hi.txt">404 Page</a>
+            </div>
+        </div>
+ 
+        <div class="section-card">
+            <h3>Homework 2</h3>
+ 
+            <div class="lang-label">Perl</div>
+            <div class="link-group">
+                <a href="/scripts/perlscripts/htmlhelloworld.pl">HTML Hello World</a>
+                <a href="/scripts/perlscripts/jsonhelloworld.pl">JSON Hello World</a>
+                <a href="/scripts/perlscripts/env.pl">Environment Variables</a>
+                <a href="/scripts/perlscripts/envpm.pl">Environment Variables (CGI.pm)</a>
+                <a href="/scripts/perlscripts/getecho.pl">GET Request Echo</a>
+                <a href="/scripts/perlscripts/postecho.pl">POST Request Echo</a>
+                <a href="/scripts/perlscripts/genecho.pl">General Request Echo</a>
+                <a href="/scripts/perlscripts/sessions.pl">Sessions</a>
+                <a href="/scripts/perlscripts/destroysession.pl">Destroy Session</a>
+            </div>
+ 
+            <div class="divider"></div>
+ 
+            <div class="lang-label">C++</div>
+            <div class="link-group">
+                <a href="/scripts/cscripts/hellocpp.cgi">Hello World</a>
+                <a href="/scripts/cscripts/jsonhellocpp.cgi">JSON Hello World</a>
+                <a href="/scripts/cscripts/envcpp.cgi">Environment Variables</a>
+                <a href="/scripts/cscripts/echocpp.cgi">Request Echo</a>
+                <a href="/scripts/cscripts/statecpp.cgi">State</a>
+            </div>
+ 
+            <div class="divider"></div>
+ 
+            <div class="lang-label">Python</div>
+            <div class="link-group">
+                <a href="/scripts/pythonscripts/hello.py">Hello World</a>
+                <a href="/scripts/pythonscripts/jsonhello.py">JSON Hello World</a>
+                <a href="/scripts/pythonscripts/env.py">Environment Variables</a>
+                <a href="/scripts/pythonscripts/echo.py">Request Echo</a>
+                <a href="/scripts/pythonscripts/state.py">State</a>
+            </div>
+ 
+            <div class="divider"></div>
+ 
+            <div class="lang-label">PHP</div>
+            <div class="link-group">
+                <a href="/scripts/phpscripts/hello.php">Hello World</a>
+                <a href="/scripts/phpscripts/jsonhello.php">JSON Hello World</a>
+                <a href="/scripts/phpscripts/env.php">Environment Variables</a>
+                <a href="/scripts/phpscripts/echo.php">Request Echo</a>
+                <a href="/scripts/phpscripts/state.php">State</a>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
+ 
+

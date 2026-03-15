@@ -1,0 +1,23 @@
+{
+  "name": "public_html",
+  "version": "1.0.0",
+  "description": "Team members: Nicholas Clements Grader password: Gerald123 Site link: http://niclem.site Username/password for logging into site: grader(user) / Gerald123(password) Github deployment setup: I used github actions to create a repo in the /var/www/niclem.site/ folder, using a yml file which configured the connection settings. This way I had to push changes before they were viewable on the public site Compress textual content task: The only only big change I noticed was the transferred kb reduced from around 2.5 kb to 1.1 kb Obscure server identity task:",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/nclem463/CSE135Site.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/nclem463/CSE135Site/issues"
+  },
+  "homepage": "https://github.com/nclem463/CSE135Site#readme",
+  "dependencies": {
+    "logrocket": "^12.0.0"
+  }
+}
